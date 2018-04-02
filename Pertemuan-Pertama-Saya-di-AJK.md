@@ -1,4 +1,5 @@
-Welcome to the LBE-AJK wiki!
+Welcome to the LBE-AJK wiki punya misun!
+Perkenalkan, Saya Wisnu, Mahasiswa TC ITS 2017!
 
 Pada pertemuan pertama saya (sejauh ini satu satunya, dan sebetulnya pertemuan kedua, namun yang pertama saya sakit jadi tidak bisa hadir) kami dikenalkan kepada bidang bidang AJK, dan saya tertarik untuk mengikuti sekuritas jaringan.
 
